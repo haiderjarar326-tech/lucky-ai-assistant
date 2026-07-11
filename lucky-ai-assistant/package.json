@@ -1,0 +1,19 @@
+{
+  "name": "lucky-ai-whatsapp-gemini",
+  "version": "1.1.0",
+  "description": "Lucky AI Assistant - WhatsApp chatbot for Digital Creativity, powered by Google Gemini. Single-file, no database, production-hardened for Render.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Digital Creativity",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@google/generative-ai": "latest",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "latest"
+  }
+}
